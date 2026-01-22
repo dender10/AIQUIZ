@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "env": {
+    "INFURA_API_KEY": "cdf6cd9e3e404759acf5baab344b07c3"
+  }
+}
